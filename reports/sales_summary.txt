@@ -1,0 +1,38 @@
+NEPALMART SALES SUMMARY
+========================================
+Total number of valid orders: 51
+Total revenue: Rs. 181,180.00
+Average order value: Rs. 3,552.55
+Total items sold: 93
+Date of latest processing: 2026-12-10T12:27:56+05:45
+
+Top 5 products by revenue
+- Tablet: Rs. 24,500.00
+- Running Shoes: Rs. 7,800.00
+- Winter Coat: Rs. 7,200.00
+- Denim Jacket: Rs. 7,000.00
+- Smart Watch: Rs. 6,800.00
+
+Revenue by category
+- Electronics: Rs. 58,050.00
+- Fashion: Rs. 32,950.00
+- Home & Kitchen: Rs. 28,950.00
+- Sports: Rs. 27,100.00
+- Beauty: Rs. 18,160.00
+- Groceries: Rs. 15,970.00
+
+Revenue by city
+- Biratnagar: Rs. 41,850.00
+- Kathmandu: Rs. 28,460.00
+- Butwal: Rs. 22,470.00
+- Dharan: Rs. 21,700.00
+- Lalitpur: Rs. 18,080.00
+- Bhaktapur: Rs. 17,340.00
+- Pokhara: Rs. 16,620.00
+- Chitwan: Rs. 14,660.00
+
+Revenue by payment method
+- Khalti: Rs. 59,070.00
+- eSewa: Rs. 43,120.00
+- Card: Rs. 39,950.00
+- Cash on Delivery: Rs. 39,040.00

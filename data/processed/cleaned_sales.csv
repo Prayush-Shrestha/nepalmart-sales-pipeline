@@ -1,0 +1,52 @@
+order_id,order_date,customer_name,product_name,category,quantity,unit_price,city,payment_method,total_sales,processed_at
+NM001,2026-01-03,Aarav Shrestha,Wireless Earbuds,Electronics,2,3200.0,Kathmandu,eSewa,6400.0,2026-12-10T12:28:10+05:45
+NM002,2026-01-05,Sita Gurung,Cotton Kurta,Fashion,1,2450.0,Pokhara,Khalti,2450.0,2026-12-10T12:28:10+05:45
+NM003,2026-01-06,Rohan Karki,Electric Kettle,Home & Kitchen,1,2850.0,Lalitpur,Card,2850.0,2026-12-10T12:28:10+05:45
+NM004,2026-01-08,Pramila Rai,Face Serum,Beauty,2,1450.0,Bhaktapur,Cash on Delivery,2900.0,2026-12-10T12:28:10+05:45
+NM005,2026-01-10,Bikash Thapa,Basmati Rice 5kg,Groceries,3,950.0,Chitwan,eSewa,2850.0,2026-12-10T12:28:10+05:45
+NM006,2026-01-11,Nisha Lama,Yoga Mat,Sports,1,1800.0,Biratnagar,Khalti,1800.0,2026-12-10T12:28:10+05:45
+NM007,2026-01-13,Sanjay Shah,Smart Watch,Electronics,1,6800.0,Butwal,Card,6800.0,2026-12-10T12:28:10+05:45
+NM008,2026-01-15,Anjali Joshi,Denim Jacket,Fashion,2,3500.0,Dharan,Cash on Delivery,7000.0,2026-12-10T12:28:10+05:45
+NM009,2026-01-17,Manish Adhikari,Nonstick Pan,Home & Kitchen,1,2200.0,Kathmandu,eSewa,2200.0,2026-12-10T12:28:10+05:45
+NM010,2026-01-19,Kabita Poudel,Lipstick Set,Beauty,3,750.0,Pokhara,Khalti,2250.0,2026-12-10T12:28:10+05:45
+NM011,2026-01-21,Deepak Bista,Cooking Oil 5L,Groceries,2,1650.0,Lalitpur,Card,3300.0,2026-12-10T12:28:10+05:45
+NM012,2026-01-23,Rekha Tamang,Cricket Bat,Sports,1,4200.0,Bhaktapur,Cash on Delivery,4200.0,2026-12-10T12:28:10+05:45
+NM013,2026-02-02,Suman Rana,Bluetooth Speaker,Electronics,1,4500.0,Chitwan,eSewa,4500.0,2026-12-10T12:28:10+05:45
+NM014,2026-02-04,Meena KC,Running Shoes,Sports,2,3900.0,Biratnagar,Khalti,7800.0,2026-12-10T12:28:10+05:45
+NM015,2026-02-06,Rajesh Chaudhary,Table Lamp,Home & Kitchen,2,1250.0,Butwal,Card,2500.0,2026-12-10T12:28:10+05:45
+NM016,2026-02-08,Sunita Basnet,Shawl,Fashion,1,2100.0,Dharan,Cash on Delivery,2100.0,2026-12-10T12:28:10+05:45
+NM017,2026-02-10,Prakash Yadav,Power Bank,Electronics,2,2400.0,Kathmandu,eSewa,4800.0,2026-12-10T12:28:10+05:45
+NM018,2026-02-12,Anu Shahi,Shampoo Pack,Beauty,2,980.0,Pokhara,Khalti,1960.0,2026-12-10T12:28:10+05:45
+NM019,2026-02-14,Suraj Magar,Lentils 2kg,Groceries,4,320.0,Lalitpur,Card,1280.0,2026-12-10T12:28:10+05:45
+NM020,2026-02-16,Rita Koirala,Football,Sports,1,2600.0,Bhaktapur,Cash on Delivery,2600.0,2026-12-10T12:28:10+05:45
+NM021,2026-02-18,Hari Bhandari,USB Keyboard,Electronics,1,1950.0,Chitwan,eSewa,1950.0,2026-12-10T12:28:10+05:45
+NM022,2026-02-20,Gita Acharya,Handbag,Fashion,1,2800.0,Biratnagar,Khalti,2800.0,2026-12-10T12:28:10+05:45
+NM023,2026-02-22,Binod Maharjan,Storage Box Set,Home & Kitchen,3,850.0,Butwal,Card,2550.0,2026-12-10T12:28:10+05:45
+NM024,2026-02-24,Asha Ghimire,Moisturizer,Beauty,2,1100.0,Dharan,Cash on Delivery,2200.0,2026-12-10T12:28:10+05:45
+NM025,2026-02-26,Nabin Sarki,Instant Noodles Pack,Groceries,5,480.0,Kathmandu,eSewa,2400.0,2026-12-10T12:28:10+05:45
+NM026,2026-03-03,Pooja Raut,Skipping Rope,Sports,2,650.0,Pokhara,Khalti,1300.0,2026-12-10T12:28:10+05:45
+NM027,2026-03-05,Kiran Khadka,Phone Stand,Electronics,3,700.0,Lalitpur,Card,2100.0,2026-12-10T12:28:10+05:45
+NM028,2026-03-07,Maya Bhattarai,Summer Dress,Fashion,1,3200.0,Bhaktapur,Cash on Delivery,3200.0,2026-12-10T12:28:10+05:45
+NM029,2026-03-09,Anil Nepali,Water Bottle Set,Home & Kitchen,2,1200.0,Chitwan,eSewa,2400.0,2026-12-10T12:28:10+05:45
+NM030,2026-03-11,Sabina Gurung,Sunscreen,Beauty,1,1350.0,Biratnagar,Khalti,1350.0,2026-12-10T12:28:10+05:45
+NM031,2026-03-13,Dinesh Oli,Tea Pack,Groceries,3,540.0,Butwal,Card,1620.0,2026-12-10T12:28:10+05:45
+NM032,2026-03-15,Sonam Sherpa,Badminton Racket,Sports,1,3100.0,Dharan,Cash on Delivery,3100.0,2026-12-10T12:28:10+05:45
+NM033,2026-03-17,Ramesh Dhakal,Webcam,Electronics,1,5200.0,Kathmandu,eSewa,5200.0,2026-12-10T12:28:10+05:45
+NM034,2026-03-19,Kusum Khatri,Formal Shirt,Fashion,2,1900.0,Pokhara,Khalti,3800.0,2026-12-10T12:28:10+05:45
+NM035,2026-03-21,Alina Shrestha,Blender,Home & Kitchen,1,4750.0,Lalitpur,Card,4750.0,2026-12-10T12:28:10+05:45
+NM036,2026-03-23,Bipin Tamang,Body Lotion,Beauty,2,870.0,Bhaktapur,Cash on Delivery,1740.0,2026-12-10T12:28:10+05:45
+NM037,2026-03-25,Chandra BK,Chiura 2kg,Groceries,2,380.0,Chitwan,eSewa,760.0,2026-12-10T12:28:10+05:45
+NM038,2026-04-02,Neha Karki,Dumbbell Set,Sports,1,3600.0,Biratnagar,Khalti,3600.0,2026-12-10T12:28:10+05:45
+NM039,2026-04-04,Sagar Rai,Charging Cable,Electronics,4,450.0,Butwal,Card,1800.0,2026-12-10T12:28:10+05:45
+NM040,2026-04-06,Indira Lama,Sneakers,Fashion,1,4400.0,Dharan,Cash on Delivery,4400.0,2026-12-10T12:28:10+05:45
+NM041,2026-04-08,Amit Shrestha,Pressure Cooker,Home & Kitchen,1,5600.0,Kathmandu,eSewa,5600.0,2026-12-10T12:28:10+05:45
+NM042,2026-04-10,Rina Poudel,Hair Dryer,Beauty,1,3300.0,Pokhara,Khalti,3300.0,2026-12-10T12:28:10+05:45
+NM043,2026-04-12,Salina Thapa,Tea Set,Home & Kitchen,2,1600.0,Lalitpur,Card,3200.0,2026-12-10T12:28:10+05:45
+NM044,2026-04-14,Arjun KC,Protein Bar Pack,Sports,3,900.0,Bhaktapur,Cash on Delivery,2700.0,2026-12-10T12:28:10+05:45
+NM045,2026-04-16,Tulsi Rai,Honey 1kg,Groceries,2,1100.0,Chitwan,eSewa,2200.0,2026-12-10T12:28:10+05:45
+NM046,2026-04-18,Pratik Jha,Tablet,Electronics,1,24500.0,Biratnagar,Khalti,24500.0,2026-12-10T12:28:10+05:45
+NM047,2026-04-20,Elina Gurung,Winter Coat,Fashion,1,7200.0,Butwal,Card,7200.0,2026-12-10T12:28:10+05:45
+NM048,2026-04-22,Niraj Bista,Wall Clock,Home & Kitchen,2,1450.0,Dharan,Cash on Delivery,2900.0,2026-12-10T12:28:10+05:45
+NM049,2026-04-24,Karuna Basnet,Face Wash,Beauty,3,620.0,Kathmandu,eSewa,1860.0,2026-12-10T12:28:10+05:45
+NM050,2026-04-26,Gopal Yadav,Coffee Pack,Groceries,2,780.0,Pokhara,Khalti,1560.0,2026-12-10T12:28:10+05:45
+NM051,2026-04-28,,Hair Oil,Beauty,1,600.0,Lalitpur,Khalti,600.0,2026-12-10T12:28:10+05:45
